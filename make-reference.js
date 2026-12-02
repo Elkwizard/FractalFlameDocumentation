@@ -88,9 +88,9 @@ const SECTIONS = {
 						parameters
 							.map(param => `* **${
 								param.name
-							}**\n\tType: \`${
+							}**\n\n\tType: \`${
 								param.type
-							}\`\n\t${
+							}\`\n\n\t${
 								param.desc
 							}`)
 							.join("\n")
@@ -111,7 +111,7 @@ const SECTIONS = {
 					parameters
 						.map(param => param.name)
 						.join(", ")
-				})\n${signature.desc}\n${detailedReturn}\n${detailedParams}\n${bar}`;
+				})\n${signature.desc}\n${detailedReturn}\n${detailedParams}\n\n${bar}`;
 			})
 			.join("\n\n");
 

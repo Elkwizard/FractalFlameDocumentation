@@ -28,17 +28,26 @@ Creates a new color from four channel values. The `a` parameter has a default va
 `Color`
 #### Parameters
 * **r**
+
 	Type: `number`
+
 	The red channel, from 0 to 255
 * **g**
+
 	Type: `number`
+
 	The green channel, from 0 to 255
 * **b**
+
 	Type: `number`
+
 	The blue channel, from 0 to 255
 * **a**
+
 	Type: `number`
+
 	The alpha channel, from 0 to 1
+
 ---
 
 ### Color.prototype.incorporate(color)
@@ -46,5 +55,8 @@ Mutates the caller to be the arithmetic mean of itself and the other provided co
 
 #### Parameters
 * **color**
+
 	Type: `Color`
+
 	The color to blend with
+

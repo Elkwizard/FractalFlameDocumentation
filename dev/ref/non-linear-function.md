@@ -36,11 +36,16 @@ Creates a new unparameterized NLF from an implementation.
 `NonLinearFunction`
 #### Parameters
 * **name**
+
 	Type: `string`
+
 	The human-readable name of the NLF
 * **implementation**
+
 	Type: `(point: Vector2D) => Vector2D`
+
 	The unparameterized transformation represented by the NLF
+
 ---
 
 ### NonLinearFunction.prototype.constructor(name, implementation, paramsRadii)
@@ -56,18 +61,26 @@ new NonLinearFunction(
 `NonLinearFunction`
 #### Parameters
 * **name**
+
 	Type: `string`
+
 	The human-readable name of the NLF
 * **implementation**
+
 	Type: `(params: number[]) => (point: Vector2D) => Vector2D`
+
 	A function which closes over the provided `params` array and uses it to create a transformation for the NLF. Note that changes to the parameters will be performed by mutating the original array, rather than by calling this provided function a second time
 * **paramsRadii**
+
 	Type: `number[]`
+
 	The range of possible values for each parameter, where each element *r* denotes that the associated parameter can be anywhere in the interval [-*r*, *r*].
+
 ---
 
 ### NonLinearFunction.prototype.createUI()
 Creates the configuration UI associated with the NLF, which can be appended directly into the sidebar's HTML. This function must be called only once.
 #### Return Type
 `HTMLElement`
+
 

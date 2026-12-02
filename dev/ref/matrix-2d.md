@@ -30,23 +30,36 @@ Creates a new Matrix2D from its elements.
 `Matrix2D`
 #### Parameters
 * **a**
+
 	Type: `number`
+
 	The element labeled `a` in the diagram
 * **b**
+
 	Type: `number`
+
 	The element labeled `b` in the diagram
 * **c**
+
 	Type: `number`
+
 	The element labeled `c` in the diagram
 * **d**
+
 	Type: `number`
+
 	The element labeled `d` in the diagram
 * **e**
+
 	Type: `number`
+
 	The element labeled `e` in the diagram
 * **f**
+
 	Type: `number`
+
 	The element labeled `f` in the diagram
+
 ---
 
 ### Matrix2D.prototype.times(vector)
@@ -55,5 +68,8 @@ Returns the affine matrix vector product between the caller and a given vector. 
 `Vector2D`
 #### Parameters
 * **vector**
+
 	Type: `Vector2D`
+
 	The vector to transform
+

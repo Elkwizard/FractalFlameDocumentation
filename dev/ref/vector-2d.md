@@ -28,17 +28,23 @@ Creates a new Vector2D using its cartesian coordinates
 `Vector2D`
 #### Parameters
 * **x**
+
 	Type: `number`
+
 	The x coordinate of the vector
 * **y**
+
 	Type: `number`
+
 	The y coordinate of the vector
+
 ---
 
 ### Vector2D.prototype.angle()
 Computes the *θ* coordinate of the vector.
 #### Return Type
 `number`
+
 
 ---
 
@@ -47,6 +53,7 @@ Computes the length of the vector.
 #### Return Type
 `number`
 
+
 ---
 
 ### Vector2D.prototype.normalize()
@@ -54,12 +61,14 @@ Returns a vector in the same direction as the caller with length `1`. If the cal
 #### Return Type
 `Vector2D`
 
+
 ---
 
 ### Vector2D.prototype.inv()
 Returns a vector pointing in the opposite direction but with the same length as the caller.
 #### Return Type
 `Vector2D`
+
 
 ---
 
@@ -69,8 +78,11 @@ Returns the vector sum of the caller and another given vector.
 `Vector2D`
 #### Parameters
 * **addend**
+
 	Type: `Vector2D`
+
 	The vector to add
+
 ---
 
 ### Vector2D.prototype.sub(subtrahend)
@@ -79,8 +91,11 @@ Returns the vector difference between the caller and another given vector.
 `Vector2D`
 #### Parameters
 * **subtrahend**
+
 	Type: `Vector2D`
+
 	The vector to subtract
+
 ---
 
 ### Vector2D.prototype.scale(factor)
@@ -89,8 +104,11 @@ Returns the scalar/vector product between the caller and a given number.
 `Vector2D`
 #### Parameters
 * **factor**
+
 	Type: `number`
+
 	The factor to scale the length by
+
 ---
 
 ### Vector2D.prototype.dot(other)
@@ -99,8 +117,11 @@ Returns the dot product between the caller and another given vector.
 `number`
 #### Parameters
 * **other**
+
 	Type: `Vector2D`
+
 	The vector to dot with
+
 ---
 
 ### Vector2D.prototype.cross(other)
@@ -109,8 +130,11 @@ Returns the z coordinate of the cross product between the caller and another vec
 `number`
 #### Parameters
 * **other**
+
 	Type: `Vector2D`
+
 	The vector to cross with
+
 ---
 
 ### Vector2D.fromPolar(theta, r)
@@ -119,8 +143,13 @@ Creates a vector from polar coordinates.
 `Vector2D`
 #### Parameters
 * **theta**
+
 	Type: `readonly number`
+
 	The polar *θ* coordinate of the vector
 * **r**
+
 	Type: `readonly number`
+
 	The polar *r* coordinate of the vector
+

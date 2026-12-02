@@ -1,5 +1,5 @@
-# Color
-This class represents a color as four channels: red, green, blue, and alpha. The three color channels typically range from 0 to 255, where 0 is absent and 255 is full brightness. The alpha channel typically ranges from 0 to 1, where 0 is transparent and 1 is opaque. Note that color channels are permitted to have any normal `number` value, and can therefore represent colors outside the normal range for intermediate computations (as in the [histogram](../what-is-the-histogram.md)).
+# class Color
+This class represents a color as four channels: red, green, blue, and alpha. The three color channels typically range from 0 to 255, where 0 is absent and 255 is full brightness. The alpha channel typically ranges from 0 to 1, where 0 is transparent and 1 is opaque. Note that all channels are permitted to have any normal `number` value, and can therefore represent colors outside the normal range for intermediate computations (as in the [histogram](../what-is-the-histogram.md)).
 
 ## Source
 FractalFlame

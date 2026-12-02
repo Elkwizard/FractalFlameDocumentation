@@ -1,4 +1,4 @@
-# NonLinearFunction
+# class NonLinearFunction
 This class represents an individual Non-Linear Function. Throughout the application, only one instance of this class exists for a given NLF. Though there is a distinction between parameterized and non-parameterized NLFs in this class' constructor, it vanishes after that point.
 
 ## Source

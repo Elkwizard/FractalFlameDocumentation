@@ -1,4 +1,4 @@
-# Matrix2D
+# class Matrix2D
 This class represents a 2x3 affine transformation matrix, capable of storing translations, shears, rotations, scales, and reflections. The 6 elements, labeled by letters, are layed out in the matrix as follows:
 ```
 ┌       ┐

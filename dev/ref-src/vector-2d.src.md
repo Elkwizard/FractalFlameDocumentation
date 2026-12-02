@@ -1,4 +1,4 @@
-# Vector2D
+# class Vector2D
 This class represents a 2-dimensional euclidean vector in cartesian coordinates, with support for many common operations and coordinate transforms.
 
 ## Source
@@ -7,8 +7,8 @@ VectorMath
 ## Properties
 number x :: the x coordinate of the vector
 number y :: the y coordinate of the vector
-@readonly number r :: the polar *r* coordinate of the vector
-@readonly number theta :: the polar *θ* coordinate of the vector
+readonly number r :: the polar *r* coordinate of the vector
+readonly number theta :: the polar *θ* coordinate of the vector
 
 ## Functions
 Vector2D constructor(
@@ -48,7 +48,7 @@ number cross(
 	Vector2D other :: the vector to cross with
 ) :: Returns the z coordinate of the cross product between the caller and another vector, both extended to 3D with a z coordinate of `0`.
 
-@static Vector2D fromPolar(
-	@theta,
+'static Vector2D fromPolar(
+	@theta
 	@r
 ) :: Creates a vector from polar coordinates.

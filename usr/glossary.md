@@ -20,7 +20,7 @@ An NLF or a Matrix.
 The strength of the effect a function has on the fractal. A function with a weight of 0 will have no effect.
 
 ### Color
-In the context of the implementation, a color is an RGBA (Red, Green, Blue, Alpha) tuple, with RGB ranging on [0, 255] and A on [0, 1].
+In the context of the implementation, a color is an RGBA (red, green, blue, alpha) tuple, with RGB ranging on [0,&nbsp;255] and A on [0,&nbsp;1].
 
 ### Iteration
 A single step of creating the fractal. During one iteration, each point is updated by a random function.

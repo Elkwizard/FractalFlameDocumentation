@@ -1,0 +1,1 @@
+node make-reference.js dev/ref-src dev/ref

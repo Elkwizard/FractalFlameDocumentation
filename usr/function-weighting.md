@@ -19,4 +19,4 @@ The image below shows the effect of different Weightings of the "Julia" NLF on a
 
 > [!NOTE] Different NLFs may react differently to Weightings, and individual Matrix Weights often only change the brightness of different parts of the fractal. This example should not be taken as representative of all Weighting effects.
 
-![a comparison of the effects of different NLF Weights for "Julia"](../img/weights.png)
+![a comparison of the effects of different NLF Weights for "Julia"](/img/weights.png)

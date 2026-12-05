@@ -2,7 +2,7 @@
 > [!NOTE] This overview assumes familiarity with FractalFlame's basic components.
 > For a summary of these concepts, please see [What is FractalFlame?](./what-is-fractalflame.md).
 
-![a screenshot of the entire interface](../img/ui/main-annotated.png)
+![a screenshot of the entire interface](/img/ui/main-annotated.png)
 
 This page attempts to answer all quick questions about the interface of [FractalFlame](https://xentempest.github.io/FractalFlame/FractalFlame.html). To find out what a specific option does, look for its letter label in the above screenshot, then read that letter's description in the list below.
 
@@ -59,7 +59,7 @@ The following settings all relate to selecting and configuring NLFs. For a deepe
 
 With Settings Open | With Settings Closed
 --- | ---
-![an image of the gear icon when the settings panel is open](../img/ui/hide-settings.png) | ![an image of the gear icon when the settings panel is closed](../img/ui/show-settings.png)
+![an image of the gear icon when the settings panel is open](/img/ui/hide-settings.png) | ![an image of the gear icon when the settings panel is closed](/img/ui/show-settings.png)
 
 **(Q)**, ***Export Fractal***: Can be right-clicked. See [Saving a Fractal](./saving-a-fractal.md) for how to use this.
 

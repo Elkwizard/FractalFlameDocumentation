@@ -1,4 +1,3 @@
-
 # What is FractalFlame?
 [FractalFlame](https://xentempest.github.io/FractalFlame/FractalFlame.html) is an online tool for creating and customizing a type of [algorithmic art](https://en.wikipedia.org/wiki/Algorithmic_art) called [fractal flames](what-is-a-fractal-flame.md). With over 100 million options and a simplified interface, FractalFlame can be used to produce an endless stream of beautifully detailed images for use as screensavers, backgrounds, and profile pictures. 
 
@@ -27,7 +26,7 @@ FractalFlame is designed to have a very simple interface. As such, some customiz
 
 > [!NOTE] These features are not present, but may be added in a future release of FractalFlame.
 
-## Lifecycle of a Fractal Flame {#lifecycle}
+## Lifecycle of a Fractal Flame
 Even once the system knows which NLFs and Matrices to use, it takes considerable computational power to produce an image of the fractal. However, to avoid the boredom of the wait, FractalFlame shows you intermediate versions of the image as it is computed. This causes it to appear blocky or grainy at first when given new settings.
 
 As time passes, the system refines the image further and further in a process called **convergence**. However, there is no well-defined final state for a fractal flame, which has two important consequences:

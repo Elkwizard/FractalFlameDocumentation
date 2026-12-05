@@ -15,10 +15,8 @@ bindButton(doAlert);
 ```
 
 #### Parameters
-* **action**
-
-	Type: `() => void`
-
+* **action**<br>
+	Type: `() => void`<br>
 	The function to call when the button is pressed. This must be a named function, and its `.name` property will be used as an `id` attribute to look up the associated HTML button
 
 ---

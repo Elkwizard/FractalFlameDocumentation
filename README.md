@@ -19,6 +19,10 @@ For the software being documented, see the [GitHub](https://github.com/XenTempes
 * [Saving the Fractal](./usr/saving-a-fractal.md)
 * [Interface Overview](./usr/interface-overview.md) (kind of also Reference)
 
+### Reference
+* [FAQ](./usr/faq.md)
+* [Glossary](./usr/glossary.md)
+
 ## Dev Docs
 
 ### Conceptual
@@ -29,3 +33,10 @@ For the software being documented, see the [GitHub](https://github.com/XenTempes
 * [Setting up FractalFlame Locally](./dev/setting-up-fractalflame-locally.md)
 * [Modifying the Log-Density Display](./dev/modifying-the-log-density-display.md)
 * [Adding a Non-Linear Function](./dev/adding-an-nlf.md)
+
+### Reference
+* [Color API](./dev/ref/color.md)
+* [Vector2D API](./dev/ref/vector-2d.md)
+* [Matrix2D API](./dev/ref/matrix-2d.md)
+* [NonLinearFunction API](./dev/ref/non-linear-function.md)
+* [UI API](./dev/ref/ui.md)

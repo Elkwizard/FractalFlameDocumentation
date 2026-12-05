@@ -6,19 +6,19 @@ The associated source code can be found in [FractalFlame.ts](https://github.com/
 
 ## Properties
 ### Color.r
-Type: `number`
+Type: `number`<br>
 The red channel, from 0 to 255
 
 ### Color.g
-Type: `number`
+Type: `number`<br>
 The green channel, from 0 to 255
 
 ### Color.b
-Type: `number`
+Type: `number`<br>
 The blue channel, from 0 to 255
 
 ### Color.a
-Type: `number`
+Type: `number`<br>
 The alpha channel, from 0 to 1
 
 ## Methods
@@ -27,25 +27,17 @@ Creates a new color from four channel values. The `a` parameter has a default va
 #### Return Type
 `Color`
 #### Parameters
-* **r**
-
-	Type: `number`
-
+* **r**<br>
+	Type: `number`<br>
 	The red channel, from 0 to 255
-* **g**
-
-	Type: `number`
-
+* **g**<br>
+	Type: `number`<br>
 	The green channel, from 0 to 255
-* **b**
-
-	Type: `number`
-
+* **b**<br>
+	Type: `number`<br>
 	The blue channel, from 0 to 255
-* **a**
-
-	Type: `number`
-
+* **a**<br>
+	Type: `number`<br>
 	The alpha channel, from 0 to 1
 
 ---
@@ -54,9 +46,7 @@ Creates a new color from four channel values. The `a` parameter has a default va
 Mutates the caller to be the arithmetic mean of itself and the other provided color.
 
 #### Parameters
-* **color**
-
-	Type: `Color`
-
+* **color**<br>
+	Type: `Color`<br>
 	The color to blend with
 

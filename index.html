@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <!-- Core Theme -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
+	<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" />
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+	<style>
+		img:not(td img) {
+			margin-top: 1em !important;
+			display: block;
+		}
+
+		p {
+			text-wrap: pretty;
+		}
+
+		:root {
+			--content-max-width: 82ch;
+		}
+
+		/* bug fix, because they couldn't be bothered to properly escape their <svg> */
+		.callout.warning {
+			--callout-charm-bg: #fcd34d center no-repeat url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20width%3D%2213%22%20height%3D%2213%22%20fill%3D%22%23a16207%22%3E%3Cpath%20d%3D%22M10%2014C10%2015.1%209.1%2016%208%2016%206.9%2016%206%2015.1%206%2014%206%2012.9%206.9%2012%208%2012%209.1%2012%2010%2012.9%2010%2014Z%22%2F%3E%3Cpath%20d%3D%22M10%201.6C10%201.2%209.8%200.9%209.6%200.7%209.2%200.3%208.6%200%208%200%207.4%200%206.8%200.2%206.5%200.6%206.2%200.9%206%201.2%206%201.6%206%201.7%206%201.8%206%201.9L6.8%209.6C6.9%209.9%207%2010.1%207.2%2010.2%207.4%2010.4%207.7%2010.5%208%2010.5%208.3%2010.5%208.6%2010.4%208.8%2010.3%209%2010.1%209.1%209.9%209.2%209.6L10%201.9C10%201.8%2010%201.7%2010%201.6Z%22%2F%3E%3C%2Fsvg%3E");
+		}
+	</style>
+  </head>
+  <body class="loading">
+    <div id="app"></div>
+
+    <!-- Configuration -->
+    <script>
+      window.$docsify = {
+		name: "FractalFlame",
+        relativePath: true,
+		loadSidebar: "/sidebar.md",
+		alias: {
+			"/.*/sidebar.md": "/sidebar.md",
+			"/": "/usr/what-is-fractalflame"
+		}
+      };
+    </script>
+
+    <!-- Docsify.js -->
+    <script src="//cdn.jsdelivr.net/npm/docsify@5"></script>
+
+    <!-- Plugins (optional) -->
+    <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
+  </body>
+</html>

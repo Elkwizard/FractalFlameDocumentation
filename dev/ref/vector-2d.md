@@ -6,19 +6,19 @@ The associated source code can be found in [VectorMath.ts](https://github.com/Xe
 
 ## Properties
 ### Vector2D.x
-Type: `number`
+Type: `number`<br>
 The x coordinate of the vector
 
 ### Vector2D.y
-Type: `number`
+Type: `number`<br>
 The y coordinate of the vector
 
 ### Vector2D.r
-Type: `readonly number`
+Type: `readonly number`<br>
 The polar *r* coordinate of the vector
 
 ### Vector2D.theta
-Type: `readonly number`
+Type: `readonly number`<br>
 The polar *θ* coordinate of the vector
 
 ## Methods
@@ -27,15 +27,11 @@ Creates a new Vector2D using its cartesian coordinates
 #### Return Type
 `Vector2D`
 #### Parameters
-* **x**
-
-	Type: `number`
-
+* **x**<br>
+	Type: `number`<br>
 	The x coordinate of the vector
-* **y**
-
-	Type: `number`
-
+* **y**<br>
+	Type: `number`<br>
 	The y coordinate of the vector
 
 ---
@@ -77,10 +73,8 @@ Returns the vector sum of the caller and another given vector.
 #### Return Type
 `Vector2D`
 #### Parameters
-* **addend**
-
-	Type: `Vector2D`
-
+* **addend**<br>
+	Type: `Vector2D`<br>
 	The vector to add
 
 ---
@@ -90,10 +84,8 @@ Returns the vector difference between the caller and another given vector.
 #### Return Type
 `Vector2D`
 #### Parameters
-* **subtrahend**
-
-	Type: `Vector2D`
-
+* **subtrahend**<br>
+	Type: `Vector2D`<br>
 	The vector to subtract
 
 ---
@@ -103,10 +95,8 @@ Returns the scalar/vector product between the caller and a given number.
 #### Return Type
 `Vector2D`
 #### Parameters
-* **factor**
-
-	Type: `number`
-
+* **factor**<br>
+	Type: `number`<br>
 	The factor to scale the length by
 
 ---
@@ -116,10 +106,8 @@ Returns the dot product between the caller and another given vector.
 #### Return Type
 `number`
 #### Parameters
-* **other**
-
-	Type: `Vector2D`
-
+* **other**<br>
+	Type: `Vector2D`<br>
 	The vector to dot with
 
 ---
@@ -129,10 +117,8 @@ Returns the z coordinate of the cross product between the caller and another vec
 #### Return Type
 `number`
 #### Parameters
-* **other**
-
-	Type: `Vector2D`
-
+* **other**<br>
+	Type: `Vector2D`<br>
 	The vector to cross with
 
 ---
@@ -142,14 +128,10 @@ Creates a vector from polar coordinates.
 #### Return Type
 `Vector2D`
 #### Parameters
-* **theta**
-
-	Type: `readonly number`
-
+* **theta**<br>
+	Type: `readonly number`<br>
 	The polar *θ* coordinate of the vector
-* **r**
-
-	Type: `readonly number`
-
+* **r**<br>
+	Type: `readonly number`<br>
 	The polar *r* coordinate of the vector
 

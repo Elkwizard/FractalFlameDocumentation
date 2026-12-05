@@ -6,7 +6,7 @@
 
 This page attempts to answer all quick questions about the interface of [FractalFlame](https://xentempest.github.io/FractalFlame/FractalFlame.html). To find out what a specific option does, look for its letter label in the above screenshot, then read that letter's description in the list below.
 
-As a general word of caution, note that almost all inputs are only reactive if you check the **Instant Changes** checkbox. If **Instant Changes** is unchecked (the default state), then pressing **Submit Changes** (or similar, see below) is required to see the effects of any settings you changed. This is to avoid [accidentally restarting a well-converged flame](./what-is-fractalflame.md#lifecycle).
+As a general word of caution, note that almost all inputs are only reactive if you check the **Instant Changes** checkbox. If **Instant Changes** is unchecked (the default state), then pressing **Submit Changes** (or similar, see below) is required to see the effects of any settings you changed. This is to avoid [accidentally restarting a well-converged flame](./what-is-fractalflame.md#lifecycle-of-a-fractal-flame).
 
 > [!WARNING] Some features interact in ways you may not expect.
 > For common issues, please see the [FAQ](./faq.md).
@@ -34,13 +34,13 @@ The following settings allow you to control the behavior of other settings or UI
 
 **(G) Uncheck All**: Disables all currently enabled NLFs.
 
-**(H) Instant Changes**: Enables or disables UI reactivity. If UI reactivity is enabled, all controls (even those outside of "General Randomization") instantly take effect and restart the [fractal convergence process](./what-is-fractalflame.md#lifecycle).
+**(H) Instant Changes**: Enables or disables UI reactivity. If UI reactivity is enabled, all controls (even those outside of "General Randomization") instantly take effect and restart the [fractal convergence process](./what-is-fractalflame.md#lifecycle-of-a-fractal-flame).
 
 **(I) Random Matrices**: Sets the number *N* of Matrices to use in the fractal flame, though not which specific ones should be used. To generate *N* new random Matrices, use **(C) Randomize Matrices**.
 
 **(J) Matrix Weight**: Sets an overall Weight for Matrices, as opposed to NLFs. For more on Weighting, see [Selecting Weights](./selecting-weights.md).
 
-**(K) Pixel Reset Frequency**: This slider is rarely used and difficult to understand. Roughly, moving it to the right will add more fine detail to the fractal, at the cost of a longer [convergence time](./what-is-fractalflame.md#lifecycle).
+**(K) Pixel Reset Frequency**: This slider is rarely used and difficult to understand. Roughly, moving it to the right will add more fine detail to the fractal, at the cost of a longer [convergence time](./what-is-fractalflame.md#lifecycle-of-a-fractal-flame).
 
 ## Non-Linear Functions
 The following settings all relate to selecting and configuring NLFs. For a deeper explanation of how to use these controls, see [Configuring NLFs](./configuring-nlfs.md).
@@ -67,4 +67,4 @@ With Settings Open | With Settings Closed
 * [FAQ](./faq.md)
 * [What is FractalFlame?](./what-is-fractal-flame.md)
 * [Configuring NLFs](./configuring-nlfs.md)
-* [Selecting Weights](./choosing-weights.md)
+* [Selecting Weights](./selecting-weights.md)

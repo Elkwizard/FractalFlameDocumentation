@@ -39,6 +39,8 @@ const parseProperty = (ctx, prop) => {
 	};
 };
 
+const newline = `<br>\n`;
+
 const SECTIONS = {
 	title(title, ...description) {
 		if (title.startsWith("class ")) {
@@ -60,7 +62,7 @@ const SECTIONS = {
 				const prop = parseProperty(this.props, line);
 				this.props[prop.name] = prop;
 				const propPath = this.isClass ? `${this.title}.` : "";
-				return `### ${propPath}${prop.name}\nType: \`${prop.type}\`\n${prop.desc}`;
+				return `### ${propPath}${prop.name}\nType: \`${prop.type}\`${newline}${prop.desc}`;
 			})
 			.join("\n\n");
 		
@@ -88,9 +90,9 @@ const SECTIONS = {
 						parameters
 							.map(param => `* **${
 								param.name
-							}**\n\n\tType: \`${
+							}**${newline}\tType: \`${
 								param.type
-							}\`\n\n\t${
+							}\`${newline}\t${
 								param.desc
 							}`)
 							.join("\n")

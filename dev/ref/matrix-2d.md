@@ -12,15 +12,15 @@ The associated source code can be found in [MatrixMath.ts](https://github.com/Xe
 
 ## Properties
 ### Matrix2D.x
-Type: `Vector2D`
+Type: `Vector2D`<br>
 The first column of the matrix, `(a, d)`
 
 ### Matrix2D.y
-Type: `Vector2D`
+Type: `Vector2D`<br>
 The second column of the matrix, `(b, e)`
 
 ### Matrix2D.z
-Type: `Vector2D`
+Type: `Vector2D`<br>
 The third column of the matrix, `(c, f)`
 
 ## Methods
@@ -29,35 +29,23 @@ Creates a new Matrix2D from its elements.
 #### Return Type
 `Matrix2D`
 #### Parameters
-* **a**
-
-	Type: `number`
-
+* **a**<br>
+	Type: `number`<br>
 	The element labeled `a` in the diagram
-* **b**
-
-	Type: `number`
-
+* **b**<br>
+	Type: `number`<br>
 	The element labeled `b` in the diagram
-* **c**
-
-	Type: `number`
-
+* **c**<br>
+	Type: `number`<br>
 	The element labeled `c` in the diagram
-* **d**
-
-	Type: `number`
-
+* **d**<br>
+	Type: `number`<br>
 	The element labeled `d` in the diagram
-* **e**
-
-	Type: `number`
-
+* **e**<br>
+	Type: `number`<br>
 	The element labeled `e` in the diagram
-* **f**
-
-	Type: `number`
-
+* **f**<br>
+	Type: `number`<br>
 	The element labeled `f` in the diagram
 
 ---
@@ -67,9 +55,7 @@ Returns the affine matrix vector product between the caller and a given vector. 
 #### Return Type
 `Vector2D`
 #### Parameters
-* **vector**
-
-	Type: `Vector2D`
-
+* **vector**<br>
+	Type: `Vector2D`<br>
 	The vector to transform
 

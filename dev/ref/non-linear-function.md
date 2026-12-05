@@ -6,27 +6,27 @@ The associated source code can be found in [NonLinearFunctions.ts](https://githu
 
 ## Properties
 ### NonLinearFunction.name
-Type: `string`
+Type: `string`<br>
 The human-readable name of the NLF
 
 ### NonLinearFunction.implementation
-Type: `(point: Vector2D) => Vector2D`
+Type: `(point: Vector2D) => Vector2D`<br>
 The transformation represented by the NLF. For parameterized NLFs, the parameters are taken from the `.params` property via a closure.
 
 ### NonLinearFunction.params
-Type: `number[]`
+Type: `number[]`<br>
 The current parameter values for the NLF
 
 ### NonLinearFunction.values
-Type: `number[]`
+Type: `number[]`<br>
 The parameter values corresponding to the sliders in the UI. When **Instant Changes** is checked, this automatically synchronizes with `.params`
 
 ### NonLinearFunction.paramsRadii
-Type: `number[]`
+Type: `number[]`<br>
 The range of possible values for each parameter, where each element *r* denotes that the associated parameter can be anywhere in the interval [-*r*, *r*].
 
 ### NonLinearFunction.isActive
-Type: `boolean`
+Type: `boolean`<br>
 Whether the NLF is used in the current fractal flame.
 
 ## Methods
@@ -35,15 +35,11 @@ Creates a new unparameterized NLF from an implementation.
 #### Return Type
 `NonLinearFunction`
 #### Parameters
-* **name**
-
-	Type: `string`
-
+* **name**<br>
+	Type: `string`<br>
 	The human-readable name of the NLF
-* **implementation**
-
-	Type: `(point: Vector2D) => Vector2D`
-
+* **implementation**<br>
+	Type: `(point: Vector2D) => Vector2D`<br>
 	The unparameterized transformation represented by the NLF
 
 ---
@@ -60,20 +56,14 @@ new NonLinearFunction(
 #### Return Type
 `NonLinearFunction`
 #### Parameters
-* **name**
-
-	Type: `string`
-
+* **name**<br>
+	Type: `string`<br>
 	The human-readable name of the NLF
-* **implementation**
-
-	Type: `(params: number[]) => (point: Vector2D) => Vector2D`
-
+* **implementation**<br>
+	Type: `(params: number[]) => (point: Vector2D) => Vector2D`<br>
 	A function which closes over the provided `params` array and uses it to create a transformation for the NLF. Note that changes to the parameters will be performed by mutating the original array, rather than by calling this provided function a second time
-* **paramsRadii**
-
-	Type: `number[]`
-
+* **paramsRadii**<br>
+	Type: `number[]`<br>
 	The range of possible values for each parameter, where each element *r* denotes that the associated parameter can be anywhere in the interval [-*r*, *r*].
 
 ---

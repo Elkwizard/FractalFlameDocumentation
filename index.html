@@ -41,10 +41,12 @@
 		loadSidebar: "/sidebar.md",
 		alias: {
 			"/.*/sidebar.md": "/sidebar.md",
-			"/": "/usr/what-is-fractalflame"
+			".*../img/(.*)": "/qimg/$1",
 		},
-
       };
+
+	  if (location.pathname === "/")
+		location.href = "#/usr/what-is-fractalflame";
     </script>
 
     <!-- Docsify.js -->

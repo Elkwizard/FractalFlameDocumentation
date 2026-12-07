@@ -39,6 +39,11 @@ const parseProperty = (ctx, prop) => {
 	};
 };
 
+const smaller = (text, levels = 1) => {
+	if (!levels) return text;
+	return `<small>${smaller(text, levels - 1)}</small>`;
+};
+
 const newline = `<br>\n`;
 
 const SECTIONS = {
@@ -109,7 +114,7 @@ const SECTIONS = {
 
 				const bar = methodIndex === totalMethods - 1 ? "" : "---";
 
-				return `### ${propPath}${signature.name}(${
+				return `### ${smaller(propPath, 3)}<br>${signature.name}(${
 					parameters
 						.map(param => param.name)
 						.join(", ")

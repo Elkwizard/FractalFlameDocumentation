@@ -22,7 +22,7 @@ Type: `readonly number`<br>
 The polar *θ* coordinate of the vector
 
 ## Methods
-### Vector2D.prototype.constructor(x, y)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>constructor(x, y)
 Creates a new Vector2D using its cartesian coordinates
 #### Return Type
 `Vector2D`
@@ -36,7 +36,7 @@ Creates a new Vector2D using its cartesian coordinates
 
 ---
 
-### Vector2D.prototype.angle()
+### <small><small><small>Vector2D.prototype.</small></small></small><br>angle()
 Computes the *θ* coordinate of the vector.
 #### Return Type
 `number`
@@ -44,7 +44,7 @@ Computes the *θ* coordinate of the vector.
 
 ---
 
-### Vector2D.prototype.length()
+### <small><small><small>Vector2D.prototype.</small></small></small><br>length()
 Computes the length of the vector.
 #### Return Type
 `number`
@@ -52,7 +52,7 @@ Computes the length of the vector.
 
 ---
 
-### Vector2D.prototype.normalize()
+### <small><small><small>Vector2D.prototype.</small></small></small><br>normalize()
 Returns a vector in the same direction as the caller with length `1`. If the caller is the zero vector, the behavior is undefined.
 #### Return Type
 `Vector2D`
@@ -60,7 +60,7 @@ Returns a vector in the same direction as the caller with length `1`. If the cal
 
 ---
 
-### Vector2D.prototype.inv()
+### <small><small><small>Vector2D.prototype.</small></small></small><br>inv()
 Returns a vector pointing in the opposite direction but with the same length as the caller.
 #### Return Type
 `Vector2D`
@@ -68,7 +68,7 @@ Returns a vector pointing in the opposite direction but with the same length as 
 
 ---
 
-### Vector2D.prototype.add(addend)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>add(addend)
 Returns the vector sum of the caller and another given vector.
 #### Return Type
 `Vector2D`
@@ -79,7 +79,7 @@ Returns the vector sum of the caller and another given vector.
 
 ---
 
-### Vector2D.prototype.sub(subtrahend)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>sub(subtrahend)
 Returns the vector difference between the caller and another given vector.
 #### Return Type
 `Vector2D`
@@ -90,7 +90,7 @@ Returns the vector difference between the caller and another given vector.
 
 ---
 
-### Vector2D.prototype.scale(factor)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>scale(factor)
 Returns the scalar/vector product between the caller and a given number.
 #### Return Type
 `Vector2D`
@@ -101,7 +101,7 @@ Returns the scalar/vector product between the caller and a given number.
 
 ---
 
-### Vector2D.prototype.dot(other)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>dot(other)
 Returns the dot product between the caller and another given vector.
 #### Return Type
 `number`
@@ -112,7 +112,7 @@ Returns the dot product between the caller and another given vector.
 
 ---
 
-### Vector2D.prototype.cross(other)
+### <small><small><small>Vector2D.prototype.</small></small></small><br>cross(other)
 Returns the z coordinate of the cross product between the caller and another vector, both extended to 3D with a z coordinate of `0`.
 #### Return Type
 `number`
@@ -123,7 +123,7 @@ Returns the z coordinate of the cross product between the caller and another vec
 
 ---
 
-### Vector2D.fromPolar(theta, r)
+### <small><small><small>Vector2D.</small></small></small><br>fromPolar(theta, r)
 Creates a vector from polar coordinates.
 #### Return Type
 `Vector2D`

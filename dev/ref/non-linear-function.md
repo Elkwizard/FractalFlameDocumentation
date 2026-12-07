@@ -30,7 +30,7 @@ Type: `boolean`<br>
 Whether the NLF is used in the current fractal flame.
 
 ## Methods
-### NonLinearFunction.prototype.constructor(name, implementation)
+### <small><small><small>NonLinearFunction.prototype.</small></small></small><br>constructor(name, implementation)
 Creates a new unparameterized NLF from an implementation.
 #### Return Type
 `NonLinearFunction`
@@ -44,7 +44,7 @@ Creates a new unparameterized NLF from an implementation.
 
 ---
 
-### NonLinearFunction.prototype.constructor(name, implementation, paramsRadii)
+### <small><small><small>NonLinearFunction.prototype.</small></small></small><br>constructor(name, implementation, paramsRadii)
 Creates a parameterized NLF from a function which generates an  implementation. For example, to create a function which shifts its argument on the x axis by a parameterized value ranging on [-5,&nbsp;5], one could write the following:
 ```ts
 new NonLinearFunction(
@@ -68,7 +68,7 @@ new NonLinearFunction(
 
 ---
 
-### NonLinearFunction.prototype.createUI()
+### <small><small><small>NonLinearFunction.prototype.</small></small></small><br>createUI()
 Creates the configuration UI associated with the NLF, which can be appended directly into the sidebar's HTML. This function must be called only once.
 #### Return Type
 `HTMLElement`

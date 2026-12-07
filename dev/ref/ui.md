@@ -5,7 +5,7 @@ This module provides functionality for binding effects to buttons and handling c
 The associated source code can be found in [UI.ts](https://github.com/XenTempest/FractalFlame/blob/master/UI.ts).
 
 ## Functions
-### bindButton(action)
+### <small><small><small></small></small></small><br>bindButton(action)
 Binds a function to a button based on its `.name`. For example, the following binds a handler to a button with `id="doAlert"`:
 ```ts
 function doAlert() {
@@ -21,7 +21,7 @@ bindButton(doAlert);
 
 ---
 
-### syncWithUI()
+### <small><small><small></small></small></small><br>syncWithUI()
 Submits all UI changes and restarts fractal rendering with new settings if and only if **Instant Changes** is checked. This function should be called after every UI change, such as a slider or number update, to preserve the effect of **Instant Changes**.
 
 

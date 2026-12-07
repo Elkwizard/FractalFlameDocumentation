@@ -24,7 +24,7 @@ Type: `Vector2D`<br>
 The third column of the matrix, `(c, f)`
 
 ## Methods
-### Matrix2D.prototype.constructor(a, b, c, d, e, f)
+### <small><small><small>Matrix2D.prototype.</small></small></small><br>constructor(a, b, c, d, e, f)
 Creates a new Matrix2D from its elements.
 #### Return Type
 `Matrix2D`
@@ -50,7 +50,7 @@ Creates a new Matrix2D from its elements.
 
 ---
 
-### Matrix2D.prototype.times(vector)
+### <small><small><small>Matrix2D.prototype.</small></small></small><br>times(vector)
 Returns the affine matrix vector product between the caller and a given vector. Specifically, this extends the given vector to 3D by adding a z coordinate of `1`, then left-multiplies the 3D vector by the calling matrix.
 #### Return Type
 `Vector2D`

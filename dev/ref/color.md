@@ -22,7 +22,7 @@ Type: `number`<br>
 The alpha channel, from 0 to 1
 
 ## Methods
-### Color.prototype.constructor(r, g, b, a)
+### <small><small><small>Color.prototype.</small></small></small><br>constructor(r, g, b, a)
 Creates a new color from four channel values. The `a` parameter has a default value of `1`.
 #### Return Type
 `Color`
@@ -42,7 +42,7 @@ Creates a new color from four channel values. The `a` parameter has a default va
 
 ---
 
-### Color.prototype.incorporate(color)
+### <small><small><small>Color.prototype.</small></small></small><br>incorporate(color)
 Mutates the caller to be the arithmetic mean of itself and the other provided color.
 
 #### Parameters

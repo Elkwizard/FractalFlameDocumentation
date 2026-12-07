@@ -13,5 +13,4 @@ However, Weights are not directly chosen, but rather influenced in two ways:
 * To adjust the Weight of Matrices vs. NLFs, move the Matrix Weight slider under **Random Matrices** in the settings panel. Moving the slider all the way to the right gives a Weight of 0 to all NLFs, so only Matrices have an influence on the fractal.
 ![a screenshot of the Matrix Weight slider](/img/ui/matrix-weight.png)
 
-> [!NOTE] Note
-> Changing the Matrix Weight will have no immediate effect unless **Instant Changes** is checked or you press **Submit Changes**.
+> [!NOTE] Changing the Matrix Weight will have no immediate effect unless **Instant Changes** is checked or you press **Submit Changes**.

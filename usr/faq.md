@@ -6,10 +6,10 @@ This page provides answers to (or at least addresses) common questions from new 
 By default, the **Instant Changes** box is unchecked. To see the result of your changes, either check **Instant Changes** or manually apply them by pressing **Submit Changes**. 
 
 ### Where did my fractal go?
-Unfortunately, it's probably gone. Note that no fractals are automatically saved and that pressing any of the **Randomize** buttons will completely erase the existing fractal. For how to save fractals manually, see below.
+Unfortunately, it's probably gone. Note that no fractals are automatically saved and that pressing any of the **Randomize** buttons will completely erase the existing fractal. For how to export fractals manually, see below.
 
 ### How can I keep this fractal?
-Right-click the image. See [Saving a Fractal](./saving-a-fractal.md) for specifics.
+Right-click the image. See [Exporting a Fractal](./exporting-a-fractal.md) for specifics.
 
 ### What exactly does this Matrix/NLF/Weight do?
 Hard to say! The effect of a given function or weight is highly dependent on the rest of the fractal flame. The best way to learn the answer to this question is to build an intuition through repeatedly experimenting with different settings. That being said, those who have used fractal flame for a long time have come to two clear conclusions:

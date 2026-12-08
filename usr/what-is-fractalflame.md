@@ -11,7 +11,7 @@ Each fractal flame consists of four parts, which can each be customized separate
 * **Weights**: Each NLF and Matrix has an associated Weight, which determines how much influence it has on the shape of the fractal. By adjusting Weights, a whole family of similar fractal flames can be explored. For more information on Weights, see [Function Weighting](function-weighting.md).
 
 ## What You Can Do With FractalFlame
-Using FractalFlame is a **fundamentally exploratory experience**. Most of the settings have effects which are near-impossible to describe, and a given configuration can lead to an infinite range of different images. Since the primary mode of interaction is through randomization, it is important to have a mindset of sifting through a vast set of options, hoping to find something appealing, rather than trying to create a specific image.
+Using FractalFlame is a **fundamentally exploratory experience**. Most of the settings have effects which are near-impossible to describe, and a given configuration can lead to an infinite range of different images. Since the primary mode of interaction is through randomization, it is important to have a mindset of sifting through a vast set of options, hoping to find something appealing, rather than trying to create a specific image. For an introduction to this process, please see [Exploring Fractals](./exploring-fractals.md) after this.
 
 That said, if you understand the [mathematical basis](./what-is-a-fractal-flame.md) of the application, some rudimentary goals can be achieved on purpose. To that end, when using FractalFlame, you can directly:
 * Choose any number of named NLFs and tune them to a desired outcome. Note that many NLFs have associated configurable sliders which change their effect on the fractal.
@@ -35,7 +35,7 @@ As time passes, the system refines the image further and further in a process ca
 
 > [!NOTE] If a fractal looks too fuzzy or indistinct, try giving it 10 or 20 more seconds. You may be surprised at the beauty underneath.
 
-> [!WARNING] Since changing settings requires the fractal image to be reset and reconverge, a well-converged fractal can easily be lost. Save fractals you enjoy early and often.
+> [!WARNING] Since changing settings requires the fractal image to be reset and reconverge, a well-converged fractal can easily be lost. Export fractals you enjoy early and often.
 
 ## Examples
 In the remainder of this page, images show examples of the fractal flames that can be achieved with various settings of Matrices and NLFs. Note that the following set of images is not even close to representative, and many entire categories of fractal flames are not shown here.
@@ -64,6 +64,6 @@ In the remainder of this page, images show examples of the fractal flames that c
 Want to see more of these? Try [FractalFlame](https://xentempest.github.io/FractalFlame/FractalFlame.html) yourself!
 
 ## See Also
-* [Interface Overview](./interface-overview.md)
+* [Exploring Fractals](./exploring-fractals.md)
 * [What is a FractalFlame?](./what-is-a-fractal-flame.md)
 * [FAQ](./faq.md)

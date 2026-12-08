@@ -5,12 +5,13 @@
 	- [Non-Linear Functions vs. Matrices](/usr/non-linear-functions-vs-matrices.md)
 	- [Function Weighting](/usr/function-weighting.md)
 - Customizing a Fractal
-	- [Interface Overview](/usr/interface-overview.md)
+	- [Exploring Fractals](/usr/exploring-fractals.md)
 	- [Configuring NLFs](/usr/configuring-nlfs.md)
 	- [Selecting Weights](/usr/selecting-weights.md)
-	- [Saving the Fractal](/usr/saving-a-fractal.md)
+	- [Exporting the Fractal](/usr/exporting-a-fractal.md)
 - Reference
 	- [FAQ](/usr/faq.md)
+	- [Interface Overview](/usr/interface-overview.md)
 	- [Glossary](/usr/glossary.md)
 - Developer Overview
 	- [System Architecture](/dev/system-architecture.md)

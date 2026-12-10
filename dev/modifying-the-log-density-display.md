@@ -31,10 +31,22 @@ Though large scale modifications to the display process are possible, this page 
 		) ** GAMMA;
 		const logDensityScaleCoefficient = colorScaleCoefficient * alpha * 255;
 		return new Color(
-			pixel.r * logDensityScaleCoefficient,
-			pixel.g * logDensityScaleCoefficient,
-			pixel.b * logDensityScaleCoefficient,
+			histogramPixel.r * logDensityScaleCoefficient,
+			histogramPixel.g * logDensityScaleCoefficient,
+			histogramPixel.b * logDensityScaleCoefficient,
 			1 // note that the maximum alpha is 1, not 255
+		);
+	}
+	```
+	This is a good starting point for creating small modifications to the current system. As an example of a drastically different implementation, a linear-density display could be achieved with the following alternate approach:
+	```ts
+	function displayShader(histogramPixel: Color, maxAlpha: number): Color {
+		const density = histogramPixel.a / maxAlpha;
+		return new Color(
+			histogramPixel.r / density,
+			histogramPixel.g / density,
+			histogramPixel.b / density,
+			1
 		);
 	}
 	```

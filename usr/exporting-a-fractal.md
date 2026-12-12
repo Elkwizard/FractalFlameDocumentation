@@ -1,5 +1,5 @@
 # Exporting a Fractal
-As mentioned in [What is FractalFlame?](./what-is-fractalflame.md#lifecycle-of-a-fractal-flame), fractal flames are never truly "done," they merely get sharper and sharper over time. A such, they can be exported at any time:
+As mentioned in [What is FractalFlame?](./what-is-fractalflame.md#lifecycle-of-a-fractal-flame), fractal flames are never truly "done," they merely get sharper and sharper over time. As such, they can be exported at any time using the following steps:
 
 1. Right-click the fractal image itself, as shown in the image. A context menu opens:
 ![an image showing the right-click menu when clicking the fractal image itself](/img/ui/right-click.png)

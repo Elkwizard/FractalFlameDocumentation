@@ -1,12 +1,12 @@
 # Modifying the Log-Density Display
 
 > [!NOTE] This process requires full familiarity with the premise of the histogram and log-density display process, as well as a local development setup of FractalFlame.
-> For an explanation of these concepts, see [here for the histogram](./what-is-the-histogram.md) and [here for the local setup](./setting-up-fractalflame-locally.md).
+> For an explanation of these concepts, see [What is the Histogram?](./what-is-the-histogram.md) and [Setting Up Fractal Flame Locally](./setting-up-fractalflame-locally.md).
 
 Though large scale modifications to the display process are possible, this page will only explain how to make pixel-local changes to the image-creation algorithm. To replace the display process:
 
 1. Navigate to `FractalFlame.ts` in your local copy of [FractalFlame](https://xentempest.github.io/FractalFlame/FractalFlame.html).
-2. Define a function (here it will be named `displayShader`, but any name is permissible) to convert a histogram color to a display color. This should be in the global scope and should have the following signature:
+2. Define a function (here it will be named `displayShader`, but any name is permissible) to convert a histogram color to a display color. This function should be in the global scope and should have the following signature:
 	```ts
 	/**
 	 * Converts a histogram pixel to a screen pixel.

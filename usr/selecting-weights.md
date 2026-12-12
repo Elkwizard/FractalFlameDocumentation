@@ -7,10 +7,10 @@ Even with identical Matrices and NLFs, different Weights can produce wildly frac
 
 However, Weights are not directly chosen, but rather influenced in two ways:
 
-* To randomize all Weights, choose the **Randomize Weights** option near the top of the settings panel. Note that this will also restart the fractal, so remember to [export your fractal](./exporting-a-fractal.md) if you don't want to lose it.
+* To randomize all Weights, choose the **Randomize Weights** option near the top of the settings panel. Note that this option will also restart the fractal's convergence, so remember to [export your fractal](./exporting-a-fractal.md) if you don't want to lose it.
 ![a screenshot of the Randomize Weights button](/img/ui/randomize-weights.png)
 
 * To adjust the Weight of Matrices vs. NLFs, move the Matrix Weight slider under **Random Matrices** in the settings panel. Moving the slider all the way to the right gives a Weight of 0 to all NLFs, so only Matrices have an influence on the fractal.
 ![a screenshot of the Matrix Weight slider](/img/ui/matrix-weight.png)
 
-> [!NOTE] Changing the Matrix Weight will have no immediate effect unless **Instant Changes** is checked or you press **Submit Changes**.
+> [!NOTE] Changing the Matrix Weight will have no immediate effect unless **Instant Changes** is checked. Press **Submit Changes** to apply the new Weight manually.

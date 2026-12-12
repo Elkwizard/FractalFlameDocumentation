@@ -5,7 +5,7 @@ To develop a version of [FractalFlame](https://xentempest.github.io/FractalFlame
 * A recent version of [Node.js](https://nodejs.org/en) and its package manager, `npm`.
 * A global installation of the [TypeScript compiler](https://www.npmjs.com/package/typescript), `tsc`.
 
-### To Get FractalFlame
+### To Download FractalFlame's Code
 1. Open a terminal in the location on your computer where you wish to place FractalFlame.
 2. Clone the FractalFlame repository with the following command:
 	```sh
